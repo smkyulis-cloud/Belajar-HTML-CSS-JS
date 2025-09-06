@@ -1,0 +1,293 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+body {
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+    padding: 20px;
+}
+.container {
+    max-width: 1200px;
+    margin: auto;
+    overflow: hidden;
+    padding: 0 20px;
+}
+.navbar {
+    background-color: #333;
+    color: #fff;
+    padding: 10px 0;
+    text-align: center;
+}
+.navbar a {
+    color: #fff;
+    text-decoration: none;
+    padding: 10px 20px;
+    display: inline-block;
+}
+.navbar a:hover {
+    background-color: #575757;
+}
+.header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+.header h1 {
+    margin-bottom: 10px;
+}
+.header p {
+    font-size: 1.2em;
+}
+.container .box {
+    background: #fff;
+    border: 1px solid #ddd;
+    padding: 20px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+.container .box h2 {
+    margin-bottom: 10px;
+}
+.container .box p {
+    font-size: 1em;
+    color: #666;
+}
+.Menu {
+    background: #333;
+    color: #fff;
+    padding: 15px;
+    width: 200px;
+    float: left;
+    height: 100vh;
+}
+.Menu h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+.Menu ul {
+    list-style: none;
+    padding: 0;
+}
+.Menu ul li {
+    margin-bottom: 10px;
+}
+.Menu ul li a {
+    color: #fff;
+    text-decoration: none;
+    display: block;
+    padding: 10px;
+    border-radius: 4px;
+}
+.Menu ul li a:hover {
+    background: #575757;
+}
+.content {
+    margin-left: 220px;
+    padding: 20px;
+}
+footer {
+    text-align: center;
+    padding: 10px;
+    background: #333;
+    color: #fff;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+footer p {
+    margin: 0;
+}
+footer a {
+    color: #fff;
+    text-decoration: none;
+}
+footer a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+    .Menu {
+        width: 100%;
+        height: auto;
+        float: none;
+    }
+    .content {
+        margin-left: 0;
+    }
+}
+@media (max-width: 600px) {
+    .navbar a {
+        display: block;
+        padding: 10px;
+    }
+}
+@media (max-width: 400px) {
+    .header h1 {
+        font-size: 1.5em;
+    }
+    .header p {
+        font-size: 1em;
+    }
+}
+@media (max-width: 400px) {
+    .container .box h2 {
+        font-size: 1.2em;
+    }
+    .container .box p {
+        font-size: 0.9em;
+    }
+}
+@media (max-width: 400px) {
+    footer p {
+        font-size: 0.8em;
+    }
+}
+@media (max-width: 400px) {
+    .Menu ul li a {
+        font-size: 0.9em;
+        padding: 8px;
+    }
+}
+@media (max-width: 400px) {
+    .navbar a {
+        font-size: 0.9em;
+        padding: 8px;
+    }
+}
+@media (max-width: 400px) {
+    .header h1 {
+        font-size: 1.2em;
+    }
+    .header p {
+        font-size: 0.9em;
+    }
+}
+@media (max-width: 400px) {
+    .container .box h2 {
+        font-size: 1em;
+    }
+    .container .box p {
+        font-size: 0.8em;
+    }
+}
+@media (max-width: 400px) {
+    footer p {
+        font-size: 0.7em;
+    }
+}
+@media (max-width: 400px) {
+    .Menu ul li a {
+        font-size: 0.8em;
+        padding: 6px;
+    }
+}
+@media (max-width: 400px) {
+    .navbar a {
+        font-size: 0.8em;
+        padding: 6px;
+    }
+}
+@media (max-width: 400px) {
+    .header h1 {
+        font-size: 1em;
+    }
+    .header p {
+        font-size: 0.8em;
+    }
+}
+@media (max-width: 400px) {
+    .container .box h2 {
+        font-size: 0.9em;
+    }
+    .container .box p {
+        font-size: 0.7em;
+    }
+}
+@media (max-width: 400px) {
+    footer p {
+        font-size: 0.6em;
+    }
+}
+@media (max-width: 400px) {
+    .Menu ul li a {
+        font-size: 0.7em;
+        padding: 5px;
+    }
+}
+@media (max-width: 400px) {
+    .navbar a {
+        font-size: 0.7em;
+        padding: 5px;
+    }
+}
+@media (max-width: 400px) {
+    .header h1 {
+        font-size: 0.9em;
+    }
+    .header p {
+        font-size: 0.7em;
+    }
+}
+
+@media (max-width: 400px) {
+    .container .box h2 {
+        font-size: 0.8em;
+    }
+    .container .box p {
+        font-size: 0.6em;
+    }
+}
+@media (max-width: 400px) {
+    footer p {
+        font-size: 0.5em;
+    }
+}
+@media (max-width: 400px) {
+    .Menu ul li a {
+        font-size: 0.6em;
+        padding: 4px;
+    }
+}
+
+    .navbar a {
+        font-size: 0.6em;
+        padding: 4px;
+    }
+    .header h1 {
+        font-size: 0.8em;
+    }
+    .header p {
+        font-size: 0.6em;
+    }
+
+    .container .box h2 {
+        font-size: 0.7em;
+    }
+
+    .container .box p {
+        font-size: 0.5em;
+    }
+
+    footer p {
+        font-size: 0.4em;
+    }
+
+    .Menu ul li a {
+        font-size: 0.5em;
+        padding: 3px;
+    }
+
+    .navbar a {
+        font-size: 0.5em;
+        padding: 3px;
+    }
+
+    .header h1 {
+        font-size: 0.7em;
+    }
+    .header p {
+        font-size: 0.5em;
+    }
